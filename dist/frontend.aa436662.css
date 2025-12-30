@@ -1,0 +1,90 @@
+body {
+  background: #f4f6f8;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  box-shadow: 0 4px 10px #0000001a;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-todo {
+  gap: 10px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.add-btn {
+  color: #fff;
+  cursor: pointer;
+  background: #4f46e5;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+}
+
+.todo-list {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.todo-item {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  display: flex;
+}
+
+.todo-item.done {
+  color: #065f46;
+  background: #ecfdf5;
+  text-decoration: line-through;
+}
+
+.actions {
+  gap: 8px;
+  display: flex;
+}
+
+.done-btn {
+  color: #fff;
+  cursor: pointer;
+  background: #10b981;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+.delete-btn {
+  color: #fff;
+  cursor: pointer;
+  background: #ef4444;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+/*# sourceMappingURL=frontend.aa436662.css.map */
